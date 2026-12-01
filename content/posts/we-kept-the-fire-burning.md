@@ -1,5 +1,5 @@
 ---
-title: Genuine Albanian Metal
+title: Syrgjyn: The Genuine Albanian Metal
 date: 2026-11-20
 category: Underground History
 author: Syrgjyn
