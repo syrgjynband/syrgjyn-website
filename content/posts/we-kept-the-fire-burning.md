@@ -1,5 +1,5 @@
 ---
-title: We Kept the Metal Fire Burning
+title: Genuine Albanian Metal
 date: 2026-11-20
 category: Underground History
 author: Syrgjyn
