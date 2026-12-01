@@ -116,7 +116,7 @@ For six years, SYRGJYN contributed to that process. Not alone. Never alone.
 
 The Albanian underground was sustained by musicians, promoters, audiences, venue operators, and countless other individuals whose contributions rarely received public recognition.
 
-Read the firsthand account in [We Kept the Metal Fire Burning](/blog/we-kept-the-fire-burning/).
+Read the firsthand account in [Genuine Albanian Metal](/posts/we-kept-the-fire-burning).
 
 ## Beyond the Pioneers: More Albanian Metal Bands Worth Discovering
 
