@@ -24,16 +24,27 @@ module.exports = class {
       "@type": "MusicGroup",
       "@id": "https://syrgjyn.com/#band",
       "name": "Syrgjyn",
+      "alternateName": "Oblivion",
       "url": "https://syrgjyn.com/",
-      "description": "Syrgjyn is an Albanian metal band founded in Tirana in 1999, known for its death metal music and its contribution to Albania's underground metal scene.",
+      "description": data.band.shortBio,
+      "mainEntityOfPage": { "@id": "https://syrgjyn.com/#webpage" },
+      "image": "https://syrgjyn.com/images/syrgjyn-social-share.jpg",
       "genre": [
         "Death Metal",
+        "Melodic Death Metal",
+        "Industrial Metal",
         "Heavy Metal"
       ],
-      "foundingDate": "1999",
+      "foundingDate": "1999-04",
       "foundingLocation": {
-        "@type": "Place",
-        "name": "Tirana, Albania"
+        "@type": "City",
+        "name": "Tirana",
+        "containedInPlace": { "@type": "Country", "name": "Albania" }
+      },
+      "subjectOf": {
+        "@type": "Article",
+        "name": "Rock music in Albania",
+        "url": "https://en.wikipedia.org/wiki/Rock_music_in_Albania#1990s"
       },
       "sameAs": [
         "https://open.spotify.com/artist/6Q56AfBOeaNPbrToA4vGDi",
@@ -58,7 +69,25 @@ module.exports = class {
       }))
     };
 
-    const json = JSON.stringify(musicGroup)
+    const webPage = {
+      "@type": "WebPage",
+      "@id": "https://syrgjyn.com/#webpage",
+      "url": "https://syrgjyn.com/",
+      "name": "Syrgjyn | Albanian Death Metal Band from Tirana Since 1999",
+      "inLanguage": "en",
+      "mainEntity": { "@id": musicGroup["@id"] },
+      "hasPart": {
+        "@type": "WebPageElement",
+        "@id": "https://syrgjyn.com/#about",
+        "name": "About Syrgjyn",
+        "about": { "@id": musicGroup["@id"] }
+      }
+    };
+
+    const json = JSON.stringify({
+      "@context": "https://schema.org",
+      "@graph": [musicGroup, webPage]
+    })
       .replace(/</g, "\\u003c");
 
     const schema = `<script type="application/ld+json">${json}</script>`;
